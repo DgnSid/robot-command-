@@ -1,17 +1,18 @@
 # Robot control panel
 
-A web page to drive a small robot from a browser: direction buttons that send commands to the robot's microcontroller over the local network.
+A web page to drive a small robot from a browser. Four buttons (forward, back, left, right) send the chosen direction to a local control server with `GET /commande?direction=...`; the server relays it to the robot.
 
 ## Structure
 
 ```
-index.html   control panel
+index.html   control panel and the sendCommand() call
 style.css    styles
 ```
 
 ## Run
 
-Open `index.html` on a device connected to the same network as the robot.
+1. Start the robot's control server on `http://localhost:3000`.
+2. Open `index.html` in a browser on the same machine.
 
 ## Author
 
